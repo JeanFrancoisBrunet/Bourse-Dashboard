@@ -101,6 +101,7 @@ Les listes de valeurs (`CAC40_ALL`, `SP500_SYMBOLS`, `NASDAQ100_SYMBOLS`…) son
 4. Relancer le dashboard et redémarrer le bot.
 
 Historique des changements :
+- **Novembre 2026** — Anthropic (`ANT`, Nasdaq) introduit en Bourse le 19 novembre 2026 : entrée « Anthropic » ajoutée à `NASDAQ100_SYMBOLS`. Aucune migration nécessaire : simple ajout, la valeur est à cocher dans « ⚙ Valeurs US ».
 - **Octobre 2026** — Paramount Skydance (`PSKY`, Nasdaq) devient Skydance Corporation (`SKYD`, NYSE) : entrée renommée dans les deux scripts. Warner Bros. Discovery (`WBD`) retiré : plus de cotation depuis le 5 octobre 2026, dans le cadre de son rachat par Skydance. Dans le bot, `/cours PSKY` ne fonctionne plus : utiliser `/cours SKYD`.
 
 ## Structure du dépôt
@@ -121,4 +122,4 @@ Bourse_Dashboard/
 
 ## Auteur
 Jean-François BRUNET - JFBConseils - Juin 2026 
-révision des datas en : octobre 2026
+révision des datas en : Novembre 2026

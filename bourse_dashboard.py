@@ -8,7 +8,7 @@
 #  Dépendances : pip install yfinance requests pillow matplotlib
 #
 #  Auteur : Jean-François BRUNET – JFBConseils – Juin 2026
-#  rév.   : Octobre 2026
+#  rév.   : Novembre 2026
 # =============================================================================
 
 import tkinter as tk
@@ -245,6 +245,7 @@ SP500_SYMBOLS = {
 # ─── NASDAQ 100 (hors S&P500 déjà listé) ───
 NASDAQ100_SYMBOLS = {
     "ADP":                       "ADP",
+    "Anthropic":                 "ANT",   # introduction en Bourse (Nasdaq) le 19 Nov. 2026
     "Booking Holdings":          "BKNG",
     "CSX":                       "CSX",
     "Gilead Sciences":           "GILD",
