@@ -1198,7 +1198,8 @@ class Dashboard(tk.Tk):
 
     def _render_us(self, data):
         """Distribue les valeurs US sur 3 colonnes côte à côte."""
-        items   = list(data.items())
+        # Tri alphabétique global (S&P 500 et NASDAQ 100 mélangés), sans tenir compte de la casse
+        items   = sorted(data.items(), key=lambda kv: kv[0].lower())
         n       = len(items)
         n_cols  = 3
         # Répartition équitable : col 0 prend le surplus si n % 3 != 0

@@ -53,6 +53,11 @@ Commandes disponibles :
 | `/refresh`                                | Force un rafraîchissement immédiat des cours                 |
 | `/aide`                                   | Mémo des commandes                                           |
 
+Menu et boutons :
+- Les commandes sont déclarées dans le menu Telegram (bouton « / » à côté du champ de saisie), via `set_my_commands` au démarrage.
+- Une commande lancée **sans argument** (`/cours`, `/retirer`, `/alerte`, `/liste`) affiche des boutons : un clic exécute la commande sur la valeur choisie. La saisie libre reste possible (`/cours LVMH`, `/ajouter nvid`, `/cours ANT`).
+- Seul le `chat_id` autorisé peut utiliser les boutons.
+
 Fonctionnement :
 - Boucle de fond (`_background_loop`) qui récupère les cours toutes les 5 minutes et déclenche les notifications d'alerte en cas de franchissement de seuil.
 - Message de démarrage automatique envoyé au chat configuré (avec vérification de la synchronisation NTP).
@@ -103,6 +108,8 @@ Les listes de valeurs (`CAC40_ALL`, `SP500_SYMBOLS`, `NASDAQ100_SYMBOLS`…) son
 Historique des changements :
 - **Novembre 2026** — Anthropic (`ANT`, Nasdaq) introduit en Bourse le 19 novembre 2026 : entrée « Anthropic » ajoutée à `NASDAQ100_SYMBOLS`. Aucune migration nécessaire : simple ajout, la valeur est à cocher dans « ⚙ Valeurs US ».
 - **Octobre 2026** — Paramount Skydance (`PSKY`, Nasdaq) devient Skydance Corporation (`SKYD`, NYSE) : entrée renommée dans les deux scripts. Warner Bros. Discovery (`WBD`) retiré : plus de cotation depuis le 5 octobre 2026, dans le cadre de son rachat par Skydance. Dans le bot, `/cours PSKY` ne fonctionne plus : utiliser `/cours SKYD`.
+- **Novembre 2026** — Dashboard, onglet « Valeurs US » : tri alphabétique global des valeurs affichées (S&P 500 et NASDAQ 100 mélangés), au lieu de l'ordre des listes (S&P 500 puis NASDAQ 100).
+- **Novembre 2026** — Bot Telegram : ajout du menu de commandes et des boutons de choix (voir « Menu et boutons »).
 
 ## Structure du dépôt
 ```
