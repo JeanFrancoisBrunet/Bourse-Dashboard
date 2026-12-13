@@ -168,11 +168,11 @@
   "chart_slots": [
     {
       "name": "LISI",
-      "period": "1 mois"
+      "period": "1 sem"
     },
     {
       "name": "Tesla",
-      "period": "1 mois"
+      "period": "1 sem"
     },
     {
       "name": "Anthropic",
